@@ -1,0 +1,355 @@
+
+/* ==========================================
+   VIDEO CALL CONTAINER
+========================================== */
+
+.video-call-container {
+  width: 100%;
+  padding: 20px;
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   VIDEO HEADER
+========================================== */
+
+.video-call-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.video-call-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.video-call-header p {
+  margin: 6px 0 0;
+  color: #9ca3af;
+  font-size: 12px;
+  word-break: break-all;
+}
+
+/* ==========================================
+   CONNECTION STATUS
+========================================== */
+
+.video-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #374151;
+  color: #d1d5db;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.video-status.active {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+/* ==========================================
+   VIDEO ERROR
+========================================== */
+
+.video-error {
+  margin-bottom: 15px;
+  padding: 10px 12px;
+  border: 1px solid #991b1b;
+  border-radius: 8px;
+  background: #450a0a;
+  color: #fecaca;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   VIDEO GRID
+========================================== */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.video-box {
+  position: relative;
+  min-width: 0;
+  min-height: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #030712;
+  border: 1px solid #374151;
+}
+
+.video-box video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  background: #030712;
+}
+
+.video-box span {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.65);
+  color: #ffffff;
+  font-size: 12px;
+  z-index: 2;
+}
+
+/* ==========================================
+   VIDEO CONTROLS
+========================================== */
+
+.video-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* ==========================================
+   START CALL BUTTON
+========================================== */
+
+.video-btn {
+  min-height: 40px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #374151;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.video-btn:hover {
+  background: #4b5563;
+}
+
+.video-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.start-btn {
+  background: #2563eb;
+}
+
+.start-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+/* ==========================================
+   ICON BUTTONS
+========================================== */
+
+.video-icon-btn {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #475569;
+  border-radius: 50%;
+
+  background: #374151;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.video-icon-btn svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 2;
+}
+
+.video-icon-btn:hover {
+  background: #4b5563;
+  border-color: #64748b;
+  transform: translateY(-2px);
+}
+
+.video-icon-btn:active {
+  transform: scale(0.94);
+}
+
+.video-icon-btn:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   MICROPHONE / CAMERA OFF
+========================================== */
+
+.video-icon-btn.control-off {
+  background: #4b3035;
+  color: #fca5a5;
+  border-color: #7f3b43;
+}
+
+.video-icon-btn.control-off:hover {
+  background: #66383e;
+}
+
+/* ==========================================
+   END CALL BUTTON
+========================================== */
+
+.video-icon-btn.end-call-icon {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+}
+
+.video-icon-btn.end-call-icon:hover {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+/* ==========================================
+   LEGACY BUTTON STYLES
+========================================== */
+
+.end-btn {
+  background: #dc2626;
+}
+
+.end-btn:hover {
+  background: #b91c1c;
+}
+
+.muted-btn {
+  background: #991b1b;
+}
+
+.muted-btn:hover {
+  background: #7f1d1d;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 600px) {
+  .video-call-container {
+    padding: 12px;
+  }
+
+  .video-call-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .video-call-header h2 {
+    font-size: 17px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .video-box,
+  .video-box video {
+    min-height: 200px;
+  }
+
+  .video-controls {
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .video-icon-btn {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ==========================================
+   COMPACT VIDEO PANEL IN IDE
+========================================== */
+
+.ide-video-window > .video-call-container {
+  padding: 10px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.ide-video-window .video-call-header {
+  margin-bottom: 10px;
+}
+
+.ide-video-window .video-call-header h2 {
+  font-size: 13px;
+}
+
+.ide-video-window .video-call-header p {
+  font-size: 9px;
+}
+
+.ide-video-window .video-grid {
+  gap: 7px;
+}
+
+.ide-video-window .video-box,
+.ide-video-window .video-box video {
+  min-height: 100px;
+}
+
+.ide-video-window .video-controls {
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.ide-video-window .video-icon-btn {
+  width: 36px;
+  height: 36px;
+}
+
+.ide-video-window .video-icon-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ide-video-window .video-btn {
+  padding: 7px 10px;
+  font-size: 10px;
+}
+
+.ide-video-window .video-error {
+  font-size: 10px;
+}

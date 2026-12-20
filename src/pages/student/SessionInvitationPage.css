@@ -1,0 +1,319 @@
+
+.invitation-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6fb;
+  color: #172033;
+}
+
+.invitation-container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.invitation-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #253b80;
+}
+
+.invitation-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #253b80;
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.invitation-card {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 12px 45px rgba(30, 45, 80, 0.08);
+}
+
+.invitation-top {
+  text-align: center;
+}
+
+.invitation-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334ca0;
+  background: #edf0ff;
+  border-radius: 18px;
+}
+
+.invitation-status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #edf0ff;
+  color: #334ca0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.invitation-top h1 {
+  margin: 18px 0 10px;
+  font-size: 32px;
+  font-weight: 800;
+  color: #172033;
+}
+
+.invitation-top p {
+  max-width: 450px;
+  margin: auto;
+  color: #697386;
+  line-height: 1.7;
+}
+
+.invitation-divider {
+  height: 1px;
+  background: #e9edf4;
+  margin: 28px 0;
+}
+
+.invitation-mentor {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.invitation-avatar {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf0ff;
+  color: #334ca0;
+  border-radius: 50%;
+}
+
+.invitation-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #8490a4;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.invitation-mentor h3,
+.invitation-detail-item h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #253047;
+}
+
+.invitation-details {
+  display: grid;
+  gap: 22px;
+  padding: 23px;
+  background: #f8f9fc;
+  border-radius: 14px;
+}
+
+.invitation-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  color: #5266b4;
+}
+
+.invitation-detail-item > div {
+  min-width: 0;
+}
+
+.invitation-detail-item h3 {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.invitation-description {
+  margin-top: 25px;
+}
+
+.invitation-description p {
+  margin: 8px 0 0;
+  color: #657087;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.invitation-expiry {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 13px;
+  background: #fff8e8;
+  color: #95651b;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.invitation-expiry svg {
+  flex-shrink: 0;
+}
+
+.invitation-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.invitation-primary-button,
+.invitation-secondary-button {
+  min-height: 48px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: 0.2s ease;
+}
+
+.invitation-primary-button {
+  background: #334ca0;
+  color: white;
+}
+
+.invitation-primary-button:hover {
+  background: #253b80;
+}
+
+.invitation-secondary-button {
+  background: #edf0ff;
+  color: #334ca0;
+}
+
+.invitation-secondary-button:hover {
+  background: #e0e5ff;
+}
+
+.invitation-primary-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.invitation-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.invitation-message svg {
+  flex-shrink: 0;
+}
+
+.invitation-message-error {
+  background: #fff0f0;
+  color: #c03939;
+}
+
+.invitation-message-success {
+  background: #eaf8ef;
+  color: #21834a;
+}
+
+.invitation-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #929bad;
+}
+
+.invitation-copyright {
+  margin-top: 22px;
+  text-align: center;
+  color: #929bad;
+  font-size: 12px;
+}
+
+.invitation-loading,
+.invitation-error {
+  text-align: center;
+  padding: 55px 30px;
+}
+
+.invitation-loading h2,
+.invitation-error h2 {
+  margin: 18px 0 8px;
+  color: #253047;
+}
+
+.invitation-loading p,
+.invitation-error p {
+  color: #697386;
+  line-height: 1.6;
+}
+
+.invitation-error > svg {
+  color: #d34a4a;
+}
+
+.invitation-error .invitation-secondary-button {
+  margin: 22px auto 0;
+}
+
+.invitation-spinner {
+  animation: invitation-spin 1s linear infinite;
+}
+
+@keyframes invitation-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .invitation-page {
+    padding: 22px 12px;
+  }
+
+  .invitation-card {
+    padding: 23px 18px;
+  }
+
+  .invitation-top h1 {
+    font-size: 27px;
+  }
+
+  .invitation-details {
+    padding: 18px 14px;
+  }
+}
