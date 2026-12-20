@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { useNavigate, useParams, useLocation } from "react-router-dom";
 import {
@@ -144,8 +143,18 @@ function SessionInvitationPage() {
   // FORMAT DATE AND TIME
   // ==========================================
 
-  const formatDate = (date: string) => {
-    return new Date(date).toLocaleDateString("en-IN", {
+  const formatDate = (date: string | null | undefined): string => {
+    if (!date) {
+      return "Not scheduled";
+    }
+
+    const parsedDate = new Date(date);
+
+    if (Number.isNaN(parsedDate.getTime())) {
+      return "Not scheduled";
+    }
+
+    return parsedDate.toLocaleDateString("en-IN", {
       weekday: "long",
       day: "numeric",
       month: "long",
@@ -153,8 +162,18 @@ function SessionInvitationPage() {
     });
   };
 
-  const formatTime = (date: string) => {
-    return new Date(date).toLocaleTimeString("en-IN", {
+  const formatTime = (date: string | null | undefined): string => {
+    if (!date) {
+      return "Not scheduled";
+    }
+
+    const parsedDate = new Date(date);
+
+    if (Number.isNaN(parsedDate.getTime())) {
+      return "Not scheduled";
+    }
+
+    return parsedDate.toLocaleTimeString("en-IN", {
       hour: "2-digit",
       minute: "2-digit",
       hour12: true,
